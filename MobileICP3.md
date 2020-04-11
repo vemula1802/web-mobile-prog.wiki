@@ -26,7 +26,7 @@
 ### Homepage of phone
 ![Homepage](https://github.com/vemula1802/web-mobile-prog/blob/master/Mobile_Lesson3/Documentation/Screenshots/Homepage.png)
 
-### App data
+### App data homepage
 ![App data](https://github.com/vemula1802/web-mobile-prog/blob/master/Mobile_Lesson3/Documentation/Screenshots/App.png)
 
 ### Output1
